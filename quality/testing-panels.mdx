@@ -1,0 +1,53 @@
+---
+title: "Testing panels"
+description: "Which panels appear on a MitWellness certificate and what each one is for."
+---
+
+Which panels a certificate carries, and why each is run. Unit conversion, limits of
+detection and the difference between counts and presence tests are covered in the
+[field reference](https://coa-schema.readthedocs.io/en/latest/fields/) rather than repeated
+here.
+
+## Panels
+
+<AccordionGroup>
+  <Accordion title="Identity" icon="fingerprint">
+    Confirms the material is the botanical named on the label. Run first, because every
+    other result is meaningless if the input is misidentified.
+  </Accordion>
+  <Accordion title="Potency" icon="chart-column">
+    Concentration of the constituents of interest, by HPLC-UV. Judged against a documented
+    specification range rather than a single target.
+  </Accordion>
+  <Accordion title="Heavy metals" icon="atom">
+    Lead, arsenic, cadmium and mercury, by ICP-MS. The four are reported together by
+    convention — a panel omitting one is worth asking about.
+  </Accordion>
+  <Accordion title="Microbial" icon="bacterium">
+    Total counts plus specified organisms. Counts and presence tests are different
+    determinations and appear differently on the document.
+  </Accordion>
+  <Accordion title="Moisture" icon="droplet">
+    Water content by loss on drying. Relevant to stability over shelf life.
+  </Accordion>
+</AccordionGroup>
+
+## Which panels a given certificate carries
+
+Read the certificate. Panels vary by product form and by what the specification for that
+product requires — a raw material and a finished capsule are not tested identically.
+
+A certificate states which panels were run. Where one is absent, it was not run, and that
+is a question worth asking rather than an assumption to make in either direction.
+
+## Where the acceptance criteria come from
+
+A compendium, an industry standard, or MitWellness's own documented specification. The
+certificate names the source per line. This documentation deliberately publishes no table of
+limits: the applicable limit depends on product category and jurisdiction, and a stale table
+would be worse than none.
+
+---
+
+*These statements have not been evaluated by the Food and Drug Administration. This product
+is not intended to diagnose, treat, cure, or prevent any disease.*
